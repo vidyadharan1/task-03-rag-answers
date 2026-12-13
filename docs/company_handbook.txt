@@ -1,0 +1,10 @@
+Acme Cloud Engineering Handbook - Remote Work & Leave Policy
+
+1. Working Hours & Core Overlap
+All engineers work flexible hours but must be online during core overlap hours from 10:00 AM to 2:00 PM EST Monday through Friday.
+
+2. Annual Paid Time Off (PTO)
+Full-time employees receive 25 days of paid time off per calendar year. PTO requests longer than 5 consecutive days require manager approval at least 3 weeks in advance.
+
+3. Home Office Stipend
+New hires receive a one-time $1,200 stipend for ergonomic chairs, monitors, or desks. Receipts must be submitted via Expensify within 60 days of the start date.
