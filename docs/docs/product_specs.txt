@@ -1,0 +1,10 @@
+PulseDB v2.4 Technical Specifications
+
+1. Storage Engine & Limits
+PulseDB uses an append-only LSM-tree storage engine. The maximum single document size is 16 MB, and the maximum batch write payload is 64 MB.
+
+2. Authentication & Security
+All API connections require TLS 1.3 and Bearer token authentication. API keys automatically expire every 90 days unless configured with a service-account rotation policy.
+
+3. Backup & Retention
+Automated point-in-time snapshots run every 6 hours and are retained for 30 days on the Pro tier and 90 days on the Enterprise tier.
